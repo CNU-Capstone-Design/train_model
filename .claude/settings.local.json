@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(pip install:*)",
+      "Bash(python3:*)",
+      "Bash(apt-get install:*)",
+      "Bash(git clone:*)",
+      "Bash(mkdir:*)",
+      "Bash(gdown:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(cd:*)",
+      "Bash(curl:*)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:nvlabs-fi-cdn.nvidia.com)",
+      "Bash(nvidia-smi:*)",
+      "Bash(kill:*)",
+      "Bash(PYTHONUNBUFFERED=1 CUDA_VISIBLE_DEVICES=1 python3 /root/jupyter/capstone/train_frozen.py 2>&1)",
+      "Bash(PYTHONUNBUFFERED=1 CUDA_VISIBLE_DEVICES=0 python3 /root/jupyter/capstone/train.py 2>&1)",
+      "Bash(PYTHONUNBUFFERED=1 CUDA_VISIBLE_DEVICES=0 python3 train.py 2>&1)",
+      "Bash(PYTHONUNBUFFERED=1 CUDA_VISIBLE_DEVICES=0 python3 /root/jupyter/capstone/region_inversion/train.py 2>&1)",
+      "Bash(rm:*)",
+      "Bash(PYTHONUNBUFFERED=1 CUDA_VISIBLE_DEVICES=1 python3 /root/jupyter/capstone/v2/train.py 2>&1)",
+      "Bash(PYTHONUNBUFFERED=1 CUDA_VISIBLE_DEVICES=1 python3 train.py --resume checkpoints/ckpt_epoch0005.pth 2>&1)",
+      "Bash(ls:*)",
+      "Read(//root/jupyter/**)",
+      "Bash(tar czf:*)",
+      "Bash(find /home/jungbug/data/korean_datasets/ -maxdepth 5 -name *.jpg -o -name *.png -o -name *.jpeg)",
+      "Bash(find '/home/jungbug/data/korean_datasets/282.한국인 얼굴 합성을 위한 발화 모습 이미지' -name *.jpg -o -name *.png)",
+      "Bash(find /home/jungbug -name *.pth -o -name *.pt)",
+      "Bash(conda run -n torch python3 -c \":*)",
+      "Bash(find /home/jungbug/coding/capstone -name *.pth -o -name *.pt)"
+    ]
+  }
+}

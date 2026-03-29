@@ -1,0 +1,33 @@
+# ── 외부 clone 레포 ──────────────────────────────────────
+face-parsing.PyTorch/
+stylegan2-pytorch/
+pixel2style2pixel/
+reference/
+
+# ── 학습된 가중치 & 체크포인트 ────────────────────────────
+*.pth
+*.pt
+*.ckpt
+checkpoints*/
+*/checkpoints*/
+
+# ── 생성 샘플 이미지 ──────────────────────────────────────
+samples*/
+*/samples*/
+
+# ── 데이터셋 ─────────────────────────────────────────────
+data/
+*.jpg
+*.jpeg
+*.png
+*.zip
+
+# ── Python 캐시 ───────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ── 기타 ─────────────────────────────────────────────────
+*.log
+.DS_Store
