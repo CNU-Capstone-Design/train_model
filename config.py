@@ -31,8 +31,8 @@ class Config:
     # ── StyleGAN2 ─────────────────────────────────────────
     # n_styles: StyleGAN2 레이어 수 (해상도별)
     #   256×256  → 14,  512×512 → 16,  1024×1024 → 18
-    stylegan2_repo    = '/root/jupyter/capstone/stylegan2-pytorch'
-    stylegan2_ckpt    = '/root/jupyter/capstone/pretrained/stylegan2-ffhq-256.pt'
+    stylegan2_repo    = '/home/jungbug/coding/capstone/stylegan2-pytorch'
+    stylegan2_ckpt    = '/home/jungbug/coding/capstone/stylegan2-ffhq-256.pt'
     n_styles          = 14      # 256×256 기준
     style_dim         = 512
     stylegan2_size    = 256     # 생성 해상도
@@ -55,6 +55,6 @@ class Config:
     save_interval  = 5
 
     # ── Paths ─────────────────────────────────────────────
-    bisenet_weights  = '/root/jupyter/capstone/pretrained/bisenet.pth'
-    checkpoint_dir   = '/root/jupyter/capstone/checkpoints'
-    sample_dir       = '/root/jupyter/capstone/samples'
+    bisenet_weights  = '/home/jungbug/coding/capstone/bisenet.pth'
+    checkpoint_dir   = '/home/jungbug/coding/capstone/checkpoints'
+    sample_dir       = '/home/jungbug/coding/capstone/samples'

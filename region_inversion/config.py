@@ -25,8 +25,8 @@ class Config:
     branch_channels  = 64
 
     # ── StyleGAN2 (pretrained, rosinality) ────────────────
-    stylegan2_repo    = '/root/jupyter/capstone/stylegan2-pytorch'
-    stylegan2_ckpt    = '/root/jupyter/capstone/pretrained/stylegan2-ffhq-256.pt'
+    stylegan2_repo    = '/home/jungbug/coding/capstone/stylegan2-pytorch'
+    stylegan2_ckpt    = '/home/jungbug/coding/capstone/stylegan2-ffhq-256.pt'
     stylegan2_size    = 256
     n_styles          = 14       # 256×256 기준
     style_dim         = 512
@@ -46,6 +46,6 @@ class Config:
     save_interval = 5
 
     # ── Paths ────────────────────────────────────────────
-    bisenet_weights  = '/root/jupyter/capstone/pretrained/bisenet.pth'
-    checkpoint_dir   = '/root/jupyter/capstone/region_inversion/checkpoints_v2_glasses'
-    sample_dir       = '/root/jupyter/capstone/region_inversion/samples_v2_glasses'
+    bisenet_weights  = '/home/jungbug/coding/capstone/bisenet.pth'
+    checkpoint_dir   = '/home/jungbug/coding/capstone/region_inversion/checkpoints_v2_glasses'
+    sample_dir       = '/home/jungbug/coding/capstone/region_inversion/samples_v2_glasses'

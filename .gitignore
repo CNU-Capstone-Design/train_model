@@ -2,6 +2,7 @@
 face-parsing.PyTorch/
 stylegan2-pytorch/
 pixel2style2pixel/
+encoder4editing/
 reference/
 
 # ── 학습된 가중치 & 체크포인트 ────────────────────────────

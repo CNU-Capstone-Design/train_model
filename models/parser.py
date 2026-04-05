@@ -17,7 +17,7 @@ import torch.nn.functional as F
 
 
 # ── BiSeNet 구현체 경로 ─────────────────────────────────
-BISENET_REPO = '/root/jupyter/capstone/face-parsing.PyTorch'
+BISENET_REPO = '/home/jungbug/coding/capstone/face-parsing.PyTorch'
 
 
 def load_bisenet(weight_path: str, device: torch.device) -> nn.Module:

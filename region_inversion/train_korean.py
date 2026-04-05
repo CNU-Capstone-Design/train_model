@@ -41,7 +41,7 @@ THIS_DIR      = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, CAPSTONE_ROOT)   # data.dataset 임포트용
 sys.path.insert(0, THIS_DIR)        # config, losses, models 임포트용
 
-from data.dataset import get_dataloader
+from data.dataset import get_aligned_dataloader
 from config import Config
 from models.full_model import RegionInversionModel
 from models.stylegan_wrapper import StyleGAN2Discriminator
@@ -75,10 +75,10 @@ def parse_args():
                         default=os.path.join(CAPSTONE_ROOT, 'stylegan2-pytorch'),
                         help='rosinality stylegan2-pytorch repo 경로')
     parser.add_argument('--checkpoint_dir', type=str,
-                        default=os.path.join(THIS_DIR, 'checkpoints_korean'),
+                        default=os.path.join(THIS_DIR, 'checkpoints_korean_aligned'),
                         help='체크포인트 저장 폴더')
     parser.add_argument('--sample_dir', type=str,
-                        default=os.path.join(THIS_DIR, 'samples_korean'),
+                        default=os.path.join(THIS_DIR, 'samples_korean_aligned'),
                         help='샘플 이미지 저장 폴더')
     parser.add_argument('--n_epochs', type=int, default=50,
                         help='추가 학습 에포크 수 (기본 50)')
@@ -86,7 +86,7 @@ def parse_args():
                         help='배치 크기 (미지정 시 config 값 사용)')
     parser.add_argument('--lr', type=float, default=None,
                         help='학습률 (미지정 시 config 값 사용)')
-    parser.add_argument('--save_interval', type=int, default=5,
+    parser.add_argument('--save_interval', type=int, default=1,
                         help='체크포인트 저장 주기 (에포크 단위)')
     parser.add_argument('--vis_interval', type=int, default=3000,
                         help='시각화 저장 주기 (스텝 단위)')
@@ -161,7 +161,7 @@ def train():
     print(f'Epochs to run:  {cfg.n_epochs}')
 
     # ── 데이터 ───────────────────────────────────────────
-    loader = get_dataloader(
+    loader = get_aligned_dataloader(
         args.data_root, cfg.img_size, cfg.batch_size, cfg.num_workers)
     print(f'Dataset size: {len(loader.dataset):,}  '
           f'steps/epoch: {len(loader)}')
