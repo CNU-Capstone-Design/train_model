@@ -1,0 +1,340 @@
+{
+  "eye": {
+    "HierInv-Region v2": {
+      "RTF": 0.0159,
+      "BGP": 0.374,
+      "IDP": 0.7254,
+      "DS": 0.0557,
+      "DS_per_region": {
+        "skin": 0.0659,
+        "brow": 0.0071,
+        "nose": 0.0075,
+        "mouth": 0.0078,
+        "hair": 0.167,
+        "ear": 0.0149,
+        "neck": 0.0142,
+        "background": 0.1449
+      },
+      "n_pairs": 100
+    },
+    "PSP (W+ interp)": {
+      "RTF": 0.0126,
+      "BGP": 0.4953,
+      "IDP": 0.2153,
+      "DS": 0.0782,
+      "DS_per_region": {
+        "skin": 0.0993,
+        "brow": 0.015,
+        "nose": 0.0133,
+        "mouth": 0.015,
+        "hair": 0.2129,
+        "ear": 0.0229,
+        "neck": 0.0249,
+        "background": 0.2002
+      },
+      "n_pairs": 100
+    },
+    "E4E (W+ interp)": {
+      "RTF": 0.0128,
+      "BGP": 0.5018,
+      "IDP": 0.4108,
+      "DS": 0.0791,
+      "DS_per_region": {
+        "skin": 0.1002,
+        "brow": 0.0144,
+        "nose": 0.0134,
+        "mouth": 0.0144,
+        "hair": 0.2131,
+        "ear": 0.0232,
+        "neck": 0.0253,
+        "background": 0.2061
+      },
+      "n_pairs": 100
+    },
+    "W-Enc (W+ interp)": {
+      "RTF": 0.0144,
+      "BGP": 0.5223,
+      "IDP": 0.1391,
+      "DS": 0.0823,
+      "DS_per_region": {
+        "skin": 0.1031,
+        "brow": 0.016,
+        "nose": 0.0144,
+        "mouth": 0.0153,
+        "hair": 0.2257,
+        "ear": 0.0236,
+        "neck": 0.027,
+        "background": 0.2099
+      },
+      "n_pairs": 100
+    }
+  },
+  "nose": {
+    "HierInv-Region v2": {
+      "RTF": 0.0152,
+      "BGP": 0.3924,
+      "IDP": 0.5264,
+      "DS": 0.0622,
+      "DS_per_region": {
+        "skin": 0.0807,
+        "brow": 0.0099,
+        "eye": 0.0095,
+        "mouth": 0.0123,
+        "hair": 0.1741,
+        "ear": 0.0192,
+        "neck": 0.0175,
+        "background": 0.1508
+      },
+      "n_pairs": 100
+    },
+    "PSP (W+ interp)": {
+      "RTF": 0.0143,
+      "BGP": 0.4869,
+      "IDP": 0.2153,
+      "DS": 0.079,
+      "DS_per_region": {
+        "skin": 0.0993,
+        "brow": 0.015,
+        "eye": 0.0112,
+        "mouth": 0.015,
+        "hair": 0.2129,
+        "ear": 0.0229,
+        "neck": 0.0249,
+        "background": 0.2002
+      },
+      "n_pairs": 100
+    },
+    "E4E (W+ interp)": {
+      "RTF": 0.0143,
+      "BGP": 0.4931,
+      "IDP": 0.4108,
+      "DS": 0.0799,
+      "DS_per_region": {
+        "skin": 0.1002,
+        "brow": 0.0144,
+        "eye": 0.0118,
+        "mouth": 0.0144,
+        "hair": 0.2131,
+        "ear": 0.0232,
+        "neck": 0.0253,
+        "background": 0.2061
+      },
+      "n_pairs": 100
+    },
+    "W-Enc (W+ interp)": {
+      "RTF": 0.0151,
+      "BGP": 0.5126,
+      "IDP": 0.1391,
+      "DS": 0.0831,
+      "DS_per_region": {
+        "skin": 0.1031,
+        "brow": 0.016,
+        "eye": 0.0126,
+        "mouth": 0.0153,
+        "hair": 0.2257,
+        "ear": 0.0236,
+        "neck": 0.027,
+        "background": 0.2099
+      },
+      "n_pairs": 100
+    }
+  },
+  "mouth": {
+    "HierInv-Region v2": {
+      "RTF": 0.0168,
+      "BGP": 0.385,
+      "IDP": 0.637,
+      "DS": 0.0591,
+      "DS_per_region": {
+        "skin": 0.074,
+        "brow": 0.0074,
+        "eye": 0.0082,
+        "nose": 0.0078,
+        "hair": 0.1696,
+        "ear": 0.0155,
+        "neck": 0.0191,
+        "background": 0.1479
+      },
+      "n_pairs": 100
+    },
+    "PSP (W+ interp)": {
+      "RTF": 0.016,
+      "BGP": 0.491,
+      "IDP": 0.2153,
+      "DS": 0.0787,
+      "DS_per_region": {
+        "skin": 0.0993,
+        "brow": 0.015,
+        "eye": 0.0112,
+        "nose": 0.0133,
+        "hair": 0.2129,
+        "ear": 0.0229,
+        "neck": 0.0249,
+        "background": 0.2002
+      },
+      "n_pairs": 100
+    },
+    "E4E (W+ interp)": {
+      "RTF": 0.0161,
+      "BGP": 0.4974,
+      "IDP": 0.4108,
+      "DS": 0.0797,
+      "DS_per_region": {
+        "skin": 0.1002,
+        "brow": 0.0144,
+        "eye": 0.0118,
+        "nose": 0.0134,
+        "hair": 0.2131,
+        "ear": 0.0232,
+        "neck": 0.0253,
+        "background": 0.2061
+      },
+      "n_pairs": 100
+    },
+    "W-Enc (W+ interp)": {
+      "RTF": 0.017,
+      "BGP": 0.5178,
+      "IDP": 0.1391,
+      "DS": 0.083,
+      "DS_per_region": {
+        "skin": 0.1031,
+        "brow": 0.016,
+        "eye": 0.0126,
+        "nose": 0.0144,
+        "hair": 0.2257,
+        "ear": 0.0236,
+        "neck": 0.027,
+        "background": 0.2099
+      },
+      "n_pairs": 100
+    }
+  },
+  "eye+nose+mouth": {
+    "HierInv-Region v2": {
+      "RTF": 0.0292,
+      "BGP": 0.4085,
+      "IDP": 0.3918,
+      "DS": 0.0835,
+      "DS_per_region": {
+        "skin": 0.0909,
+        "brow": 0.0103,
+        "hair": 0.1771,
+        "ear": 0.0201,
+        "neck": 0.0216,
+        "background": 0.154
+      },
+      "n_pairs": 100
+    },
+    "PSP (W+ interp)": {
+      "RTF": 0.0295,
+      "BGP": 0.4855,
+      "IDP": 0.2153,
+      "DS": 0.1014,
+      "DS_per_region": {
+        "skin": 0.0993,
+        "brow": 0.015,
+        "hair": 0.2129,
+        "ear": 0.0229,
+        "neck": 0.0249,
+        "background": 0.2002
+      },
+      "n_pairs": 100
+    },
+    "E4E (W+ interp)": {
+      "RTF": 0.0299,
+      "BGP": 0.4917,
+      "IDP": 0.4108,
+      "DS": 0.1027,
+      "DS_per_region": {
+        "skin": 0.1002,
+        "brow": 0.0144,
+        "hair": 0.2131,
+        "ear": 0.0232,
+        "neck": 0.0253,
+        "background": 0.2061
+      },
+      "n_pairs": 100
+    },
+    "W-Enc (W+ interp)": {
+      "RTF": 0.0321,
+      "BGP": 0.5115,
+      "IDP": 0.1391,
+      "DS": 0.1068,
+      "DS_per_region": {
+        "skin": 0.1031,
+        "brow": 0.016,
+        "hair": 0.2257,
+        "ear": 0.0236,
+        "neck": 0.027,
+        "background": 0.2099
+      },
+      "n_pairs": 100
+    }
+  },
+  "brow+eye": {
+    "HierInv-Region v2": {
+      "RTF": 0.0246,
+      "BGP": 0.374,
+      "IDP": 0.682,
+      "DS": 0.063,
+      "DS_per_region": {
+        "skin": 0.0671,
+        "nose": 0.0076,
+        "mouth": 0.0078,
+        "hair": 0.1671,
+        "ear": 0.0149,
+        "neck": 0.0142,
+        "background": 0.1449
+      },
+      "n_pairs": 100
+    },
+    "PSP (W+ interp)": {
+      "RTF": 0.0197,
+      "BGP": 0.4923,
+      "IDP": 0.2153,
+      "DS": 0.0875,
+      "DS_per_region": {
+        "skin": 0.0993,
+        "nose": 0.0133,
+        "mouth": 0.015,
+        "hair": 0.2129,
+        "ear": 0.0229,
+        "neck": 0.0249,
+        "background": 0.2002
+      },
+      "n_pairs": 100
+    },
+    "E4E (W+ interp)": {
+      "RTF": 0.0194,
+      "BGP": 0.4997,
+      "IDP": 0.4108,
+      "DS": 0.0886,
+      "DS_per_region": {
+        "skin": 0.1002,
+        "nose": 0.0134,
+        "mouth": 0.0144,
+        "hair": 0.2131,
+        "ear": 0.0232,
+        "neck": 0.0253,
+        "background": 0.2061
+      },
+      "n_pairs": 100
+    },
+    "W-Enc (W+ interp)": {
+      "RTF": 0.0214,
+      "BGP": 0.5198,
+      "IDP": 0.1391,
+      "DS": 0.092,
+      "DS_per_region": {
+        "skin": 0.1031,
+        "nose": 0.0144,
+        "mouth": 0.0153,
+        "hair": 0.2257,
+        "ear": 0.0236,
+        "neck": 0.027,
+        "background": 0.2099
+      },
+      "n_pairs": 100
+    }
+  }
+}

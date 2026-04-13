@@ -32,3 +32,7 @@ __pycache__/
 # ── 기타 ─────────────────────────────────────────────────
 *.log
 .DS_Store
+
+*.pkl
+*.pth
+stylegan2-ada-pytorch/

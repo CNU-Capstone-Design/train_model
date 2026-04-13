@@ -1,0 +1,30 @@
+[
+  {
+    "LPIPS": 0.3978,
+    "PSNR": 19.13,
+    "SSIM": 0.6006,
+    "n": 200,
+    "model": "PSP"
+  },
+  {
+    "LPIPS": 0.3962,
+    "PSNR": 19.0,
+    "SSIM": 0.5939,
+    "n": 200,
+    "model": "E4E"
+  },
+  {
+    "LPIPS": 0.4377,
+    "PSNR": 17.75,
+    "SSIM": 0.5569,
+    "n": 200,
+    "model": "W-Encoder"
+  },
+  {
+    "LPIPS": 0.419,
+    "PSNR": 18.16,
+    "SSIM": 0.5682,
+    "n": 200,
+    "model": "SF-GAN (Ours)"
+  }
+]

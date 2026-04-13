@@ -35,14 +35,12 @@ class Config:
     branch_channels  = 64      # per-region branch 출력 채널
     branch_spatial   = 8       # 최종 branch feature 공간 크기
 
-    # ── StyleGAN2 ───────────────────────────────────────────
-    stylegan2_ckpt  = os.path.join(_ROOT, 'stylegan2-ffhq-256.pt')
-    stylegan2_repo  = os.path.join(_ROOT, 'stylegan2-pytorch')
+    # ── StyleGAN2 (NVIDIA ADA .pkl) ─────────────────────────
+    stylegan2_ckpt  = os.path.join(_ROOT, 'stylegan2-celebahq-256x256.pkl')
+    stylegan2_ada_repo = os.path.join(_ROOT, 'stylegan2-ada-pytorch')
     stylegan2_size  = 256
-    channel_multiplier = 1     # stylegan2-ffhq-256.pt는 Ada 변환 weight (multiplier=1)
     n_styles        = 14       # 256px StyleGAN2: 14 W 벡터
     style_dim       = 512
-    stylegan_finetune_layers = 0   # 완전 동결
 
     # ── Pre-trained weights ─────────────────────────────────
     bisenet_weights = os.path.join(_ROOT, 'bisenet.pth')

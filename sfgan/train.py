@@ -13,6 +13,9 @@ E4E 확장 모델: per-region W+ mapper on CelebA-256.
 import os
 import sys
 import argparse
+import warnings
+warnings.filterwarnings('ignore', message='.*upfirdn2d.*')
+warnings.filterwarnings('ignore', message='.*Failed to build CUDA kernels.*')
 
 import torch
 import torch.nn as nn
@@ -28,7 +31,7 @@ from config import Config
 from data.dataset import get_dataloader
 from models.full_model import SFGANModel
 from models.id_loss import IDLoss
-from models.stylegan_wrapper import StyleGAN2Discriminator
+from models.stylegan_wrapper import StyleGAN2DiscriminatorADA as StyleGAN2Discriminator
 from losses import ReconLoss, StyleGANLoss, w_norm_loss, r1_penalty
 
 
@@ -59,9 +62,8 @@ def train():
     # ── 모델 ────────────────────────────────────────────────
     G = SFGANModel(cfg, device).to(device)
     D = StyleGAN2Discriminator(
-        size=cfg.stylegan2_size,
-        repo_path=cfg.stylegan2_repo,
-        channel_multiplier=cfg.channel_multiplier,
+        ckpt_path=cfg.stylegan2_ckpt,
+        ada_repo_path=cfg.stylegan2_ada_repo,
     ).to(device)
 
     # ── 손실 ────────────────────────────────────────────────

@@ -16,7 +16,7 @@ from .parser import FaceParser
 from .encoder import ResNetEncoder
 from .branches import RegionBranches
 from .region_mapper import PerRegionWPlusMapper
-from .stylegan_wrapper import StyleGAN2Generator
+from .stylegan_wrapper import StyleGAN2GeneratorADA
 
 
 class SFGANModel(nn.Module):
@@ -29,12 +29,9 @@ class SFGANModel(nn.Module):
         # ── Frozen ──────────────────────────────────────────
         self.parser = FaceParser(cfg.bisenet_weights, cfg.REGIONS, device)
 
-        self.stylegan = StyleGAN2Generator(
+        self.stylegan = StyleGAN2GeneratorADA(
             ckpt_path=cfg.stylegan2_ckpt,
-            size=cfg.stylegan2_size,
-            repo_path=cfg.stylegan2_repo,
-            channel_multiplier=cfg.channel_multiplier,
-            finetune_layers=cfg.stylegan_finetune_layers,
+            ada_repo_path=cfg.stylegan2_ada_repo,
         )
 
         # ── Trainable ────────────────────────────────────────
